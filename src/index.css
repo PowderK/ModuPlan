@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased overflow-hidden;
+  }
+
+  /* Custom scrollbar for light theme */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(241, 245, 249, 0.8);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(203, 213, 225, 0.9);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.9);
+  }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 1);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(226, 232, 240, 1);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.glass-card:hover {
+  border-color: rgba(203, 213, 225, 1);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Light Theme Badges */
+.badge-blue {
+  @apply bg-blue-50 text-blue-700 border border-blue-200;
+}
+.badge-red {
+  @apply bg-red-50 text-red-700 border border-red-200;
+}
+.badge-yellow {
+  @apply bg-amber-50 text-amber-800 border border-amber-200;
+}
+.badge-green {
+  @apply bg-emerald-50 text-emerald-700 border border-emerald-200;
+}
+.badge-orange {
+  @apply bg-orange-50 text-orange-700 border border-orange-200;
+}
+.badge-purple {
+  @apply bg-purple-50 text-purple-700 border border-purple-200;
+}
+.badge-gray {
+  @apply bg-slate-100 text-slate-700 border border-slate-200;
+}
